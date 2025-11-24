@@ -33,6 +33,7 @@ body {
     height: 200px;
     background-color: Navy;
     border: solid 4px black;
+    position: absolute;
 }
 
 
@@ -56,3 +57,4 @@ body {
     overflow-y: scroll;
     color: aliceblue;
 }
+
