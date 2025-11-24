@@ -1,0 +1,58 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height:100%;
+    background: linear-gradient(#05e0fc, #051afc)
+}
+
+.header h1 {
+    color: blue;
+    text-align: center;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+.header button {
+    display: block;
+    margin: auto;
+    height: fit-content;
+    width: fit-content;
+    font-size: 14px;
+    padding: 10px;
+    color: #05fcb6;
+    background-color: black;
+    border-radius: 10px;
+    font-family: 'Press Start 2P', cursive;
+}
+
+.note {
+    width: 200px;
+    height: 200px;
+    background-color: Navy;
+    border: solid 4px black;
+}
+
+
+.toolbar {
+    background-color: magenta;
+    text-align: right;
+}
+
+
+.toolbar span
+{
+    font-size: 20px;
+    margin-right: 5px;
+    color: ivory;
+    font-weight: 800;
+}
+
+
+.editable {
+    height: 88%;
+    overflow-y: scroll;
+    color: aliceblue;
+}
